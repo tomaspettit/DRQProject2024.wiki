@@ -50,7 +50,7 @@ and then, run the server (server.js) on Visual Studio Code terminal prompt:
 ```bash
 cd BackEnd
 nodemon server.js
-# This will run the server on (server.js).
+# This will run the server (server.js).
 ```
 Both of them will start when the server.js will be running into http://localhost:4000 and while the application react will be running into http://localhost:3000.
 
