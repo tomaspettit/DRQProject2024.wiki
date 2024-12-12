@@ -20,10 +20,27 @@ To get you started, when your an Admin, use CRUD (Create, Read, Update & Delete)
    * **Add Poster** - What kind of URL link poster would you add
    * **Add Website** - Copy the link of the website and using a poster (image) as a link
    * **Invalidation** - If any of those inputs has been not added into the input box, it will be invalid unless you input all five of them and it will work.
+![createImage](https://github.com/user-attachments/assets/81321132-ca25-4e0e-a7f9-24ae2a6e9cee)
+
+
+
 
 2. Read data (read.js): To look how many gaming data's do you have now. It has two button on the bottom of the two prices, blue button is for updating data and the red button is for deleting data that has been group buttons.
+![readImage](https://github.com/user-attachments/assets/8bb9ba52-5837-446c-9555-2bf244a9a19b)
+
 3. Updating data (update.js): Whatever your thinking, you can update whatever data you want, click the blue button for updating. It would be the same way as Creating Data (create.js)  
+![updateImage](https://github.com/user-attachments/assets/3606aa11-47ba-4893-a4af-502a6a4b48bf)
+
 4. Deleting data: Whatever your thinking that you don't want, click the red button for updating. 
+  * Before Delete Data
+![beforeDeleteImage](https://github.com/user-attachments/assets/1b4a54e6-5666-4ba9-8e07-46edb7721239)
+
+  * After Delete
+   
+![afterDeleteImage](https://github.com/user-attachments/assets/ca02967c-485d-470c-943c-902c9cc31b13)
+
+
+
 
 ## Instructions
 ### 1. Set Up the Applications
@@ -48,7 +65,7 @@ npm start
 ```
 and then, run the server (server.js) on Visual Studio Code terminal prompt:
 ```bash
-cd BackEnd
+cd Server
 nodemon server.js
 # This will run the server (server.js).
 ```
