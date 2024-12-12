@@ -22,7 +22,7 @@ To get you started, when your an Admin, use CRUD (Create, Read, Update & Delete)
    * **Invalidation** - If any of those inputs has been not added into the input box, it will be invalid unless you input all five of them and it will work.
 
 2. Read data (read.js): To look how many gaming data's do you have now. It has two button on the bottom of the two prices, blue button is for updating data and the red button is for deleting data that has been group buttons.
-3. Updating data (update.js): Whatever your thinking, you can update whatever data you want, click the blue button for updating.  
+3. Updating data (update.js): Whatever your thinking, you can update whatever data you want, click the blue button for updating. It would be the same way as Creating Data (create.js)  
 4. Deleting data: Whatever your thinking that you don't want, click the red button for updating. 
 
 ## Instructions
